@@ -4,3 +4,7 @@ Welcome to the ZooApplication wiki!
 16.12.
 
 Heute möchte ich, die Home Seite weiter bearbeiten. Hierbei ist mir wichtig, dass evtl. erste Bilder vorhanden sind. Ausserdem möchte ich einen Header und Footer für die Seiten hinzufügen.
+
+25.12.
+
+Ich versuche die Home Seite weiter zu bearbeiten. Die Buttons sind mit dem Routing eingerichtet auf allen Seiten, allerdings habe ich mich noch nicht ganz für den Aufbau der Seiten entschieden. Das Logo werde ich wahrscheinlich nicht verwenden dürfen, da dass Copyright zutrifft.
