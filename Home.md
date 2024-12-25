@@ -7,4 +7,5 @@ Heute möchte ich, die Home Seite weiter bearbeiten. Hierbei ist mir wichtig, da
 
 25.12.
 
-Ich versuche die Home Seite weiter zu bearbeiten. Die Buttons sind mit dem Routing eingerichtet auf allen Seiten, allerdings habe ich mich noch nicht ganz für den Aufbau der Seiten entschieden. Das Logo werde ich wahrscheinlich nicht verwenden dürfen, da dass Copyright zutrifft.
+Ich versuche die Home Seite weiter zu bearbeiten. Die Buttons sind mit dem Routing eingerichtet auf allen Seiten, allerdings habe ich mich noch nicht ganz für den Aufbau der Seiten entschieden. Das Logo werde ich wahrscheinlich nicht verwenden dürfen, da dass Copyright zutrifft
+**GITHUB COMMITS funktionieren nicht! ZWINGEND LÖSEN**
