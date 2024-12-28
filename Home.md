@@ -9,3 +9,6 @@ Heute möchte ich, die Home Seite weiter bearbeiten. Hierbei ist mir wichtig, da
 
 Ich versuche die Home Seite weiter zu bearbeiten. Die Buttons sind mit dem Routing eingerichtet auf allen Seiten, allerdings habe ich mich noch nicht ganz für den Aufbau der Seiten entschieden. Das Logo werde ich wahrscheinlich nicht verwenden dürfen, da dass Copyright zutrifft
 **GITHUB COMMITS funktionieren nicht! ZWINGEND LÖSEN**
+
+28.12.
+Das Problem GITHUB Commits wurde fürs Erste behoben. Mal sehen, wie lange es läuft.
