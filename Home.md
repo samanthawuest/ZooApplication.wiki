@@ -12,3 +12,9 @@ Ich versuche die Home Seite weiter zu bearbeiten. Die Buttons sind mit dem Routi
 
 28.12.
 Das Problem GITHUB Commits wurde fürs Erste behoben. Mal sehen, wie lange es läuft.
+
+30.12
+Weiterer Aufbau der Seiten und Überlegungen zum Aufarbeiten gemacht.
+
+31.12
+PDF muss noch hinzugefügt werden, Funktioniert noch nicht.
