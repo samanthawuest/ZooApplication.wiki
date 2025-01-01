@@ -18,3 +18,6 @@ Weiterer Aufbau der Seiten und Überlegungen zum Aufarbeiten gemacht.
 
 31.12
 PDF muss noch hinzugefügt werden, Funktioniert noch nicht.
+
+01.01
+Nächster Git Commit gemacht. PDF funktioniert immer noch nicht.
