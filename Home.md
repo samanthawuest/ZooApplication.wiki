@@ -21,3 +21,10 @@ PDF muss noch hinzugefügt werden, Funktioniert noch nicht.
 
 01.01
 Nächster Git Commit gemacht. PDF funktioniert immer noch nicht.
+
+04.01
+PDF macht Fortschritte, nun weitere Seiten hinzugefügt. Ich habe mir Überlegungen zum Backend für das Login gemacht.
+
+05.01.
+
+06.01
