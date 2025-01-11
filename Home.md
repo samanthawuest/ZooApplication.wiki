@@ -26,5 +26,19 @@ Nächster Git Commit gemacht. PDF funktioniert immer noch nicht.
 PDF macht Fortschritte, nun weitere Seiten hinzugefügt. Ich habe mir Überlegungen zum Backend für das Login gemacht.
 
 05.01.
+Ich habe am Backend gearbeitet und die HTTP Requests begonnen zu schreiben. Ausserdem habe ich weiter an den restlichen Seiten gearbeitet.
 
 06.01
+Mittlerweile habe ich jeden Tag am Projekt gearbeitet, da ich noch möglichst weit kommen wollte. Mir gefällt die Arbeit sehr und finde es schade, dass wir schon am 12.1 abgeben müssen.
+
+07.01
+Das Backend macht mir zu schaffen, aber ich mache Fortschritte.
+
+08.01
+Nun habe ich das Login ziemlich fertig, allerdings teste ich noch ein paar Fälle und schaue dann wie ich diese Fälle beheben kann.
+
+10.01
+
+11.01
+
+12.01
