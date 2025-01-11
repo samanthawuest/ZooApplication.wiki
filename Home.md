@@ -38,6 +38,7 @@ Das Backend macht mir zu schaffen, aber ich mache Fortschritte.
 Nun habe ich das Login ziemlich fertig, allerdings teste ich noch ein paar Fälle und schaue dann wie ich diese Fälle beheben kann.
 
 10.01
+Heute habe ich geschafft den Kalender auf der Audioguides Seite komplett fertig zustellen, ich habe nach einer OpenSource Vorlage gearbeitet.
 
 11.01
 
