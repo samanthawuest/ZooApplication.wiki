@@ -41,5 +41,7 @@ Nun habe ich das Login ziemlich fertig, allerdings teste ich noch ein paar Fäll
 Heute habe ich geschafft den Kalender auf der Audioguides Seite komplett fertig zustellen, ich habe nach einer OpenSource Vorlage gearbeitet.
 
 11.01
+Heute habe ich mich mit der Bestätigungsseite auseinander gesetzt und versucht die Daten von der Kalenderseite auf die Bestätigungsseite zu bekommen. Mir ist es nicht gelungen und dies finde ich sehr frustrierend. In den letzten Tagen war mein Druck spürbar. Ich wollte mein Projekt perfekt machen, allerdings lief mir langsam aber sicher die Zeit davon. Trotzdem bin ich stolz darauf, was ich geschafft habe.
 
 12.01
+Am letzten Tag des Projektes habe ich nochmals an jedem Detail gefeilt, bin allerdings trotzdem nicht 100% zufrieden. Einzelne Sachen wurden nicht fertig. Aus diesem Grund gebe ich heute zwar ab, da wir eine Abgabe im Teams haben, aber ich werde trotzdem noch weiter daran arbeiten und die Seite weiter ausbauen.
